@@ -33,7 +33,7 @@ According to CISA and FBI Advisory AA21-131A, DarkSide ransomware was deployed a
 | Phishing (T1566) | Malicious email reaches users | Spam filtering; block executable attachments |
 | Exploit Public-Facing Application (T1190) and External Remote Services (T1133) | Internet-exposed remote access is an entry point | Multi-factor authentication for remote access |
 | Remote Desktop Protocol for persistence | Attacker keeps a remote foothold | Limit and monitor remote access paths |
-| Multi-hop proxy / TOR for command and control (T1090.003) | Hidden outbound traffic | Monitor and restrict outbound connections |
+| Multi-hop proxy / TOR for command and control (T1090.003) | Hidden outbound traffic | Monitor or block inbound connections from Tor exit nodes where not expected; filter ingress and egress traffic with known malicious IP addresses |
 | IT/OT boundary | OT was shut down as a precaution even though lateral movement was not indicated | Robust segmentation between IT and OT networks |
 
 **3. Reasoning (my analysis, not a claim about the company)**
